@@ -5,10 +5,10 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ## [Unreleased]
 
-## [0.1.0] - não lançado
+## [0.1.0] - 2026-12-05
 
 ### Adicionado
-- `SignDocsBrasilServiceProvider` com auto-discovery: registra o `SignDocsBrasilClient` do SDK PHP oficial (`signdocs-brasil/signdocs-brasil-php` ^2.4) como singleton, a partir de `config/signdocsbrasil.php`.
+- `SignDocsBrasilServiceProvider` com auto-discovery: registra o `SignDocsBrasilClient` do SDK PHP oficial (`signdocs-brasil/signdocs-brasil-php` ^2.4.1) como singleton, a partir de `config/signdocsbrasil.php`.
 - Autenticação por `client_secret` ou `private_key_jwt` (ES256, `SIGNDOCSBRASIL_PRIVATE_KEY_PATH` ou `SIGNDOCSBRASIL_PRIVATE_KEY` + `SIGNDOCSBRASIL_KID`).
 - Ambientes `hml` (padrão) e `prod` via `SIGNDOCSBRASIL_ENVIRONMENT`.
 - Cache do token OAuth2 no cache do Laravel (`LaravelTokenCache`), compartilhado entre requisições e workers de fila; a chave nunca contém o segredo.
