@@ -1,0 +1,78 @@
+{
+    "name": "signdocs-brasil/signdocs-brasil-laravel",
+    "description": "Pacote oficial Laravel para a API SignDocs Brasil: assinatura eletrônica e digital (ICP-Brasil), envelopes e webhooks (official Laravel integration for the SignDocs Brasil e-signature API)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "signdocs",
+        "signdocs-brasil",
+        "assinatura-eletronica",
+        "assinatura-digital",
+        "e-signature",
+        "icp-brasil",
+        "webhooks",
+        "brasil"
+    ],
+    "homepage": "https://signdocs.com.br",
+    "support": {
+        "docs": "https://docs.signdocs.com.br",
+        "issues": "https://github.com/signdocsbrasil/signdocs-brasil-laravel/issues",
+        "source": "https://github.com/signdocsbrasil/signdocs-brasil-laravel"
+    },
+    "authors": [
+        {
+            "name": "SignDocs Brasil",
+            "email": "administrativo@signdocs.com.br",
+            "homepage": "https://signdocs.com.br"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "signdocs-brasil/signdocs-brasil-php": "^2.4",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/contracts": "^10.0|^11.0|^12.0",
+        "illuminate/console": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0",
+        "illuminate/events": "^10.0|^11.0|^12.0",
+        "illuminate/cache": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SignDocsBrasil\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SignDocsBrasil\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SignDocsBrasil\\Laravel\\SignDocsBrasilServiceProvider"
+            ],
+            "aliases": {
+                "SignDocsBrasil": "SignDocsBrasil\\Laravel\\Facades\\SignDocsBrasil"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true,
+        "audit": {
+            "ignore": {
+                "PKSA-y2cr-5h3j-g3ys": "CVE-2025-45769 (firebase/php-jwt <7): signdocs-brasil-php 2.4.0 still requires firebase/php-jwt ^6.0. Remove once the SDK allows ^7."
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
