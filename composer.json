@@ -29,7 +29,7 @@
     ],
     "require": {
         "php": "^8.1",
-        "signdocs-brasil/signdocs-brasil-php": "^2.4",
+        "signdocs-brasil/signdocs-brasil-php": "^2.4.1",
         "illuminate/support": "^10.0|^11.0|^12.0",
         "illuminate/contracts": "^10.0|^11.0|^12.0",
         "illuminate/console": "^10.0|^11.0|^12.0",
@@ -66,12 +66,7 @@
         "test": "phpunit"
     },
     "config": {
-        "sort-packages": true,
-        "audit": {
-            "ignore": {
-                "PKSA-y2cr-5h3j-g3ys": "CVE-2025-45769 (firebase/php-jwt <7): signdocs-brasil-php 2.4.0 still requires firebase/php-jwt ^6.0. Remove once the SDK allows ^7."
-            }
-        }
+        "sort-packages": true
     },
     "minimum-stability": "stable",
     "prefer-stable": true

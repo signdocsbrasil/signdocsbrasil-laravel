@@ -26,12 +26,6 @@ O provider e a facade são registrados automaticamente. Para publicar o arquivo 
 php artisan vendor:publish --tag=signdocsbrasil-config
 ```
 
-> **Aviso de segurança do Composer.** O SDK PHP 2.4.0 ainda exige `firebase/php-jwt ^6.0`, que tem um aviso publicado (CVE-2025-45769, corrigido na 7.0). O Composer 2.9+ bloqueia por padrão pacotes com aviso e a instalação falha com "these were not loaded, because they are affected by security advisories". Até o SDK aceitar a 7.x, inclua no `composer.json` da sua aplicação:
->
-> ```json
-> "config": { "audit": { "ignore": ["PKSA-y2cr-5h3j-g3ys"] } }
-> ```
-
 ## Configuração (.env)
 
 ```dotenv
